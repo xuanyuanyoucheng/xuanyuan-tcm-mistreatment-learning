@@ -1,0 +1,12 @@
+# 空白 Issue 配置
+# 安全原则：禁用空白 Issue，引导用户使用结构化模板，降低隐私与恶意内容风险。
+
+blank_issues_enabled: false
+
+contact_links:
+  - name: 内容修订提案
+    url: https://github.com/xuanyuanyoucheng/xuanyuan-tcm-mistreatment-learning/tree/main/community/proposals
+    about: 修改或删除现有公共学习单元前，请先创建内容修订提案。
+  - name: 安全报告（保密）
+    url: https://github.com/xuanyuanyoucheng/xuanyuan-tcm-mistreatment-learning/security/advisories/new
+    about: 涉及私人资料泄漏、密钥、古籍出处泄漏或医疗安全风险时，请通过 GitHub Security Advisory 保密上报。

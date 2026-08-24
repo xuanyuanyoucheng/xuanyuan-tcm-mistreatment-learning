@@ -1,0 +1,5 @@
+# 文件责任人（CODEOWNERS）
+
+本文件使用 GitHub CODEOWNERS 机制，将仓库内所有文件的默认审查责任人设置为仓库所有者，确保任何 Pull Request 的改动都必须经过所有者审阅。
+
+* @xuanyuanyoucheng

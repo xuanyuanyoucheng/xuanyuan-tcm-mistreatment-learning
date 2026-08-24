@@ -1,0 +1,47 @@
+name: 安全报告（Security Report）
+description: 仅供报告安全与隐私问题（私人资料泄漏、API Key、古籍出处泄漏、医疗安全风险、恶意文件）。请勿公开扩散。
+title: "[安全] 私密安全报告"
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **重要**：本表单只用于安全报告。**请不要在此填写个人病历或隐私信息。** 涉及具体敏感内容时，建议通过 GitHub Security Advisory（Security → Report a vulnerability）保密上报。
+
+        **不要**把私人资料、密钥或可定位个人的信息张贴在公开 Issue 中。
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 问题类型
+      multiple: true
+      options:
+        - 私人资料泄漏
+        - API Key / 密钥泄漏
+        - 古籍出处泄漏
+        - 医疗安全风险
+        - 恶意文件 / 供应链风险
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 概要描述（请勿粘贴敏感原文）
+      description: 用概括性语言描述问题，不要直接粘贴私人资料、完整密钥或病历内容。
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 大致位置（如已知）
+      description: 例如某文件路径或 URL；不确定可填"未知"
+    validations:
+      required: false
+  - type: dropdown
+    id: consent
+    attributes:
+      label: 是否同意保密处理
+      options:
+        - "是，我同意保密处理且不公开扩散"
+    validations:
+      required: true

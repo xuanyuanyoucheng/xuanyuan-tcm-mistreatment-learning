@@ -1,0 +1,48 @@
+name: 卡片勘误（card-correction）
+description: 报告学习单元卡片中的白话文问题、错字、分类问题、危险信号遗漏或错误决策链问题。
+title: "[卡片勘误] <填写 public_id 或简短问题描述>"
+labels: ["card-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请提供卡片信息。**不要**在 Issue 中粘贴个人病历、隐私数据或诊疗建议。
+  - type: input
+    id: public_id
+    attributes:
+      label: public_id（必填）
+      description: 卡片文件名的主题部分（不含 .md），例如 MJ-002003ed9728643b
+      placeholder: MJ-xxxxxxxxxxxxxxxx
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: 问题类型
+      description: 请选择最接近的问题类型（可多选）
+      multiple: true
+      options:
+        - 白话文问题（表达不通顺 / 与原文不符）
+        - 错字 / 标点错误
+        - 分类问题（误治方式 / 病证 / 危险信号 / 功能变量归类不当）
+        - 危险信号遗漏
+        - 错误决策链问题
+        - 学习要点 / 功能变量启示表述不当
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 请具体描述问题出现在哪一段、与你的判断差异是什么
+      placeholder: 例如：白话讲述第二段结尾的"……"翻译不准确，原文应为……
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 修改建议（可选）
+      description: 如你愿意，可给出建议的修改内容（请遵守 not_a_rule 与免责声明要求）
+    validations:
+      required: false

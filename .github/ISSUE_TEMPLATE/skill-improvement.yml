@@ -1,0 +1,43 @@
+name: SKILL 改进建议（skill-improvement）
+description: 提交 SKILL 使用方式、索引、检索和回答规则的改进建议。
+title: "[SKILL改进] <简述改进点>"
+labels: ["skill-improvement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本表单用于提交 **SKILL 使用方式、索引、检索与回答规则**的改进建议。
+  - type: textarea
+    id: goal
+    attributes:
+      label: 改进目标
+      description: 你希望改进 SKILL 的哪个方面？例如检索速度、索引准确性、回答质量、使用说明清晰度。
+    validations:
+      required: true
+  - type: textarea
+    id: current_behavior
+    attributes:
+      label: 当前行为 / 现状
+      description: 目前 SKILL 是如何工作的？你遇到了什么问题？
+    validations:
+      required: true
+  - type: textarea
+    id: suggested_change
+    attributes:
+      label: 建议的修改
+      description: 你建议如何修改？请尽量具体（例如：修改索引文件、新增检索路径、调整五问框架的表述）。
+    validations:
+      required: true
+  - type: textarea
+    id: expected_effect
+    attributes:
+      label: 预期效果
+      description: 修改后希望达到什么效果？
+    validations:
+      required: false
+  - type: input
+    id: github
+    attributes:
+      label: 你的 GitHub 账号（可选）
+    validations:
+      required: false
