@@ -74,8 +74,8 @@ def build_valid_repo(root):
         """)
     readme = "# 测试仓库\n\n学习用。"
     license_ = textwrap.dedent("""\
-        Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-        (CC BY-NC-SA 4.0)
+        Creative Commons Attribution 4.0 International
+        (CC BY 4.0)
         """)
 
     disclaimer = "AI整理，未经临床同行评审。本内容仅用于学习与风险警示，不构成诊断、处方、剂量或治疗建议。请勿模仿古方用药。"
@@ -98,6 +98,8 @@ def build_valid_repo(root):
         f.write(readme)
     with open(os.path.join(root, "LICENSE"), "w", encoding="utf-8") as f:
         f.write(license_)
+    with open(os.path.join(root, "LICENSE-CODE"), "w", encoding="utf-8") as f:
+        f.write("MIT License\n")
     with open(os.path.join(root, "references", "warning-cases", "MJ-aaa.md"), "w", encoding="utf-8") as f:
         f.write(card_warning)
     with open(os.path.join(root, "references", "medical-discourses", "MJ-bbb.md"), "w", encoding="utf-8") as f:
@@ -346,11 +348,12 @@ class TestRequiredFiles:
         assert code != 0
         assert "README" in out
 
-    def test_missing_license(self, repo):
-        os.remove(os.path.join(repo, "LICENSE"))
+    @pytest.mark.parametrize("filename", ["LICENSE", "LICENSE-CODE"])
+    def test_missing_license(self, repo, filename):
+        os.remove(os.path.join(repo, filename))
         code, out = run_validator(repo)
         assert code != 0
-        assert "LICENSE" in out
+        assert f"ERROR [required-files] 缺少必需文件: {filename}" in out
 
     def test_missing_release_manifest(self, repo):
         os.remove(os.path.join(repo, "RELEASE_MANIFEST.json"))
@@ -619,15 +622,16 @@ class TestPrChecks:
         code, out = run_validator(repo, base_ref=base)
         assert code == 0, out
 
-    def test_delete_security_boundary_fails(self, tmp_path):
+    @pytest.mark.parametrize("filename", ["SECURITY.md", "LICENSE-CODE"])
+    def test_delete_security_boundary_fails(self, tmp_path, filename):
         repo = build_valid_repo(str(tmp_path))
         base = self._make_git_repo(repo)
-        os.remove(os.path.join(repo, "SECURITY.md"))
+        os.remove(os.path.join(repo, filename))
         self._git(repo, "add", "-A")
-        self._git(repo, "-c", "user.email=t@t", "-c", "user.name=t", "commit", "-q", "-m", "delete security")
+        self._git(repo, "-c", "user.email=t@t", "-c", "user.name=t", "commit", "-q", "-m", f"delete {filename}")
         code, out = run_validator(repo, base_ref=base)
         assert code != 0
-        assert "SECURITY" in out
+        assert f"ERROR [pr-deletions] 不得删除安全边界文件: {filename}" in out
 
 
 class TestManifestIntegrity:

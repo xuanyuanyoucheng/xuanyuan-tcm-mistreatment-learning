@@ -2731,8 +2731,8 @@
     "references/warning-cases/MJ-ffc6b73e4f931b20.md": "79e1f03297240f75e7e6738a51fccc2e3b2e2e0331db90d63a9f04e5b72bed27",
     "references/warning-cases/MJ-ffe23640a2c521d6.md": "94069c82e0bcc912e052dbd89b51d42d0766a82b4839a3ab25595424aebd93a4",
     "references/warning-cases/MJ-ffe7b35da7917f9a.md": "4138cfaa5a406aa8cfa2ddff87ad474d35bbdf402e405397e17a2d9f7eaf2867",
-    "CONTRIBUTING.md": "68a1b62d1e36fa45cb45d64c1ca57e83bbe7fb10f6e683aa309a6bdca5d9bac1",
-    "CONTRIBUTING.en.md": "7e4e1ab53cfb6f776cddc179f63023813ea85fb96d6c0f5a8cacaa4eeddb6c4c",
+    "CONTRIBUTING.md": "9d4d438ff1d0e9b77334ed6a5d5e6f885bd3e0f371f30f25e5d644baaebb0cd8",
+    "CONTRIBUTING.en.md": "dfe72b0fe71d19867a138f9190500819f9bc545bbaf816bf4272ecb0b0ad2747",
     "GOVERNANCE.md": "d994c6e6bbafaab3b94174cba83c3583662f2d0a17dcf969b6bcd9287e0b966f",
     "CODE_OF_CONDUCT.md": "5c095dd2774238a35ad7393a282f73c1f55e6a0a0dd2d7e199aaff031857fc5a",
     "SECURITY.md": "058e058fffd8c123a927a6ba19e5946066e8330631aa900ee6cc2af071618d83",
@@ -2740,15 +2740,15 @@
     "CHANGELOG.md": "db88645951b02eb53cc726d5204a76aa6523375eee3bc5867f3a262d23c96cd5",
     "OWNER_REVIEW_GUIDE.md": "c70cb9e83392babd296094b429da9d91ba8175cef0c3cbf9b9c72cf2559dd28f",
     "community/proposals/README.md": "2c4c980aa675cb60eacd1ea0a4950695f21553523045a24bc8ca12438e0a196a",
-    "community/proposals/TEMPLATE.md": "4471957786fbb1198d38366c4641a5a17f42b545b88307fd5495c6635602eece",
-    ".github/PULL_REQUEST_TEMPLATE.md": "05910559870de594980a1312ee9682d4401014032fc0ed798a5025ef4f1bb891",
+    "community/proposals/TEMPLATE.md": "3f9bb41f71d2f439582ed8e38d92e525cbe11487c0cdff193aabe2a98b688e89",
+    ".github/PULL_REQUEST_TEMPLATE.md": "20925e4d5a71cc1f3ae01543b60dda53a4c6419ec75c84148cd457a70c31066a",
     ".github/ISSUE_TEMPLATE/card-correction.yml": "7709ab1073bfeeac293e29421a40dda1f7e68e33e0b6b8886175e246b5c01020",
     ".github/ISSUE_TEMPLATE/skill-improvement.yml": "19e4ad7468941874f32eac037a6d64c268721e4b0aed90181bb89d2787f2eea7",
     ".github/ISSUE_TEMPLATE/security-report.yml": "392db2f3b6351c9d139cef2d0c31658b1736e0bcece0ec24275646c06990b920",
     ".github/ISSUE_TEMPLATE/config.yml": "1f585800304195f0787500c297000252941f03af962e7b75bad5b33554f155af",
     ".github/workflows/validate-public-skill.yml": "cbddc273364682ba4446908db813c6ef2404e319ec4d43479498e28bd1a405c4",
-    "tools/validate_public_skill.py": "7afe22d7f1123ead500f5294bc45b651b39aa1c5b27b98ecc9775106494a2141",
-    "tests/test_validate_public_skill.py": "dc2a7645d44f84fcbabaafdae14027e6676739a9eec842e7b00848fda4193c86"
+    "tools/validate_public_skill.py": "9070632a93ba7f6a3278bfec14385410700eb196eb7afb5f50c6bf07530af2b2",
+    "tests/test_validate_public_skill.py": "b8a045cd9f2370923d12569e50aa3afbd8db7be5fe8fb5dd03e5b0301b68b53e"
   },
   "note": "本地发布草稿；私人母库、出处、账本与内部状态不包含在本包内。"
 }
