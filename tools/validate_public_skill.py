@@ -31,6 +31,7 @@ CARD_DIRS = ("warning-cases", "medical-discourses", "evidence-fragments", "colle
 REQUIRED_ROOT_FILES = (
     "README.md",
     "LICENSE",
+    "LICENSE-CODE",
     "SKILL.md",
     "RELEASE_MANIFEST.json",
     "public-manifest.json",
@@ -57,6 +58,7 @@ SECURITY_BOUNDARY_FILES = (
     "SKILL.md",
     "README.md",
     "LICENSE",
+    "LICENSE-CODE",
     "RELEASE_MANIFEST.json",
     "public-manifest.json",
     "CONTRIBUTING.md",
@@ -164,7 +166,7 @@ PROPOSAL_TEMPLATE_TEXT = """# 内容修订提案模板
 - **not_a_rule确认**：（必填，若涉及功能变量填写「是，已标注 not_a_rule」；否则填写 不适用）
 - **是否涉及个人诊疗建议**：（必填，是 / 否；必须为 否）
 - **提交者GitHub账号**：（必填）
-- **许可证确认**：（必填，填写「同意按本仓库 CC BY-NC-SA 4.0 许可证发布」）
+- **许可证确认**：（必填，填写「同意按 CC BY 4.0 发布本人有权授权的知识内容」。引用或引入古籍或第三方材料时，请注明来源及适用许可或使用依据。）
 """
 
 

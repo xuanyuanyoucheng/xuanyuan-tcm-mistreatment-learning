@@ -54,4 +54,4 @@ AI整理，DeepSeek Flash 分阶段多轮审核，未经临床同行评审。
 
 ## 许可
 
-CC BY-NC-SA 4.0（详见 LICENSE）。
+本 SKILL 中项目有权授权的内容采用 CC BY 4.0（详见 LICENSE）。古籍原文及第三方材料遵循各自适用的权利和许可。

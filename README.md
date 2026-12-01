@@ -143,7 +143,7 @@
 
 使用者必须按照许可证要求注明原作者和来源，提供许可证链接，并在修改时说明所作修改。
 
-许可证全文及说明：[LICENSE](LICENSE)
+项目许可说明见 [LICENSE](LICENSE)，完整条款见 [CC BY 4.0 官方法律文本](https://creativecommons.org/licenses/by/4.0/legalcode)。
 
 ### 2. 软件代码：MIT
 
@@ -218,7 +218,7 @@ Functional-variable insights are exploratory hypotheses marked `not_a_rule`. The
 
 ## Licensing
 
-This repository uses separate licenses for knowledge materials and software:
+This repository uses separate licenses for the knowledge materials and software that the project maintainer has the right to license:
 
 - **Knowledge materials:** Creative Commons Attribution 4.0 International ([LICENSE](LICENSE)).
 - **Software source code, scripts, tests, and tools:** MIT License ([LICENSE-CODE](LICENSE-CODE)).

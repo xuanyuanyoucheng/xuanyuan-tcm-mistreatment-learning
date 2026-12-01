@@ -9,7 +9,7 @@ Welcome to **Xuanyuan TCM Mistreatment Warning Learning Assistant**. This reposi
 ## 1. Key principles
 
 - This is a **public learning repository** publishing curated historical mistreatment cases, medical discourses and literature fragments. It is **not medical advice**.
-- By contributing you agree that **your contribution is released under the repository license (CC BY-NC-SA 4.0)**.
+- By contributing, you agree to release the portions you are authorized to license under the applicable [license](#8-license).
 - The repository owner **轩辕有承** (GitHub account `xuanyuanyoucheng`) keeps the **final editorial and merge decision**. A pull request does not mean automatic acceptance.
 - Every Pull Request (PR) automatically runs the security check **`validate-public-skill`**. PRs that fail are not merged.
 
@@ -101,7 +101,10 @@ The following are **prohibited**:
 
 ## 8. License
 
-This repository is licensed under **CC BY-NC-SA 4.0** (see `LICENSE`). By contributing you agree that your contribution is released under this license, and that others may redistribute and remix it per the license terms (attribution, non-commercial, share-alike).
+- **Knowledge materials** use [CC BY 4.0](LICENSE).
+- **Software source code, scripts, tests, and tools** use [MIT](LICENSE-CODE).
+
+By contributing, you agree to release the portions you are authorized to license under the applicable license. For mixed contributions, apply the corresponding license to each part. Historical source texts and third-party materials retain their respective rights and licenses. If you quote or include these materials, identify the source and the applicable license or basis for use.
 
 ## 9. Getting help
 
